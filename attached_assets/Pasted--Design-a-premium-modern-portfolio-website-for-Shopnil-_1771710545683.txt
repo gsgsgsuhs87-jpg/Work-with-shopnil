@@ -1,0 +1,25 @@
+*"Design a premium, modern portfolio website for Shopnil — a visionary creator, branding strategist, motion designer, video editor, and app designer/developer. The homepage should feature a bold hero section with a professional photo or logo, a tagline like “Innovating Through Design, Storytelling, and Technology”, and a clear call-to-action button.
+Include sections for:
+• 	About Me: Highlight creative journey, bilingual communication skills, and entrepreneurial projects.
+• 	Creative Expertise: Showcase branding, naming, slogan creation, and design tailored for rural and local audiences.
+• 	Video Editing & Motion Design: Present professional video projects, reels, and animations with embedded previews or thumbnails.
+• 	App Design & Development: Showcase mobile and web app projects, with mockups, UI/UX designs, and descriptions of functionality.
+• 	Projects & Ventures: Feature SixtyNine69 (video editing, motion design, branding), Noldanga delivery service branding, and other entrepreneurial initiatives.
+• 	Storytelling & Music: Present original storytelling for children and musical projects.
+• 	Testimonials: Feedback from collaborators and clients to build credibility.
+• 	Contact: Easy-to-use form plus social media links.
+Use a luxurious yet innovative design: clean white or charcoal background, bold accent colors (teal, gold, or deep red), elegant typography, and smooth animations. Ensure responsive layout for desktop and mobile, with interactive video showcases and app mockup sliders that feel premium and engaging."*
+
+🔥 Hero Tagline Options
+1. 	“Transforming Ideas into Visuals, Apps, and Stories”
+2. 	“Creative Vision Meets Smart Technology”
+3. 	“From Branding to Apps — I Design Experiences That Inspire”
+4. 	“Editing, Designing, Developing — Crafting Innovation Across Mediums”
+5. 	“Your Story, My Design — From Motion to Mobile”
+6. 	“Blending Creativity and Code to Build Tomorrow’s Experiences”
+
+🌍 Professional Bio (English + Bangla)
+English:
+"I am Shopnil — a visionary creator, branding strategist, video editor, and app designer/developer. My work blends creativity with technology, from crafting authentic brand identities for rural communities to designing modern apps and editing cinematic visuals. With a passion for storytelling and innovation, I bring ideas to life across multiple mediums, building experiences that inspire trust and connection."
+Bangla:
+"আমি শপনিল — একজন সৃজনশীল নির্মাতা, ব্র্যান্ডিং কৌশলবিদ, ভিডিও এডিটর এবং অ্যাপ ডিজাইনার/ডেভেলপার। আমার কাজ সৃজনশীলতা ও প্রযুক্তির সমন্বয়ে গড়ে ওঠে — গ্রামীণ মানুষের জন্য বিশ্বাসযোগ্য ব্র্যান্ড পরিচয় তৈরি থেকে শুরু করে আধুনিক অ্যাপ ডিজাইন এবং সিনেমাটিক ভিডিও সম্পাদনা পর্যন্ত। গল্প বলার প্রতি ভালোবাসা ও উদ্ভাবনী চিন্তার মাধ্যমে আমি এমন অভিজ্ঞতা তৈরি করি যা আস্থা ও সংযোগকে অনুপ্রাণিত করে।
