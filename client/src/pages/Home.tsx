@@ -89,7 +89,7 @@ export default function Home() {
               Innovating Through Design, <span className="text-gradient">Storytelling</span>, and Technology
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
-              I am Shopnil — a visionary creator combining technical expertise with artistic flair to build digital experiences that leave a lasting impact.
+              I am Md. Sadikul Islam (Shopnil) — a visionary creator combining technical expertise with artistic flair to build digital experiences that leave a lasting impact.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button size="lg" className="rounded-full px-8 text-base h-12 shadow-lg shadow-primary/20" onClick={() => document.getElementById('projects')?.scrollIntoView({behavior: 'smooth'})}>
@@ -131,7 +131,7 @@ export default function Home() {
                 {/* shopnil-portrait.jpg */}
                 <img 
                   src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" 
-                  alt="Shopnil Portrait" 
+                  alt="Md. Sadikul Islam Portrait" 
                   className="object-cover w-full h-full hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
@@ -447,32 +447,36 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 z-0 pointer-events-none" />
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-16">
+          <div className="grid lg:grid-cols-2 gap-16 mb-20">
             <div>
-              <SectionHeading title="Let's Work Together" subtitle="Contact Me" align="left" />
-              <p className="text-lg text-muted-foreground mb-10 max-w-md">
-                Have a project in mind? Looking for a partner who cares about your success as much as you do? Let's chat.
-              </p>
-              
-              <div className="space-y-8">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary flex-shrink-0">
-                    <Briefcase className="w-5 h-5" />
+              <SectionHeading title="Personal Information" subtitle="About Me" align="left" />
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                {[
+                  { label: "Full Name", value: "Md. Sadikul Islam" },
+                  { label: "Father's Name", value: "Md. Abdul Shahin Mondol" },
+                  { label: "Mother's Name", value: "Mst. Deiji Khanom" },
+                  { label: "Date of Birth", value: "20 Dec 2005" },
+                  { label: "Gender", value: "Male" },
+                  { label: "Religion", value: "Islam" },
+                  { label: "Marital Status", value: "Single" },
+                  { label: "Nationality", value: "Bangladeshi" },
+                  { label: "Mobile/WhatsApp", value: "01846614324" },
+                  { label: "Email", value: "islamshopnil69@gmail.com" },
+                ].map((item, i) => (
+                  <div key={i} className="flex flex-col">
+                    <span className="text-xs font-bold uppercase tracking-wider text-primary mb-1">{item.label}</span>
+                    <span className="text-foreground font-medium">{item.value}</span>
                   </div>
-                  <div>
-                    <h4 className="text-xl font-bold mb-1">Available for</h4>
-                    <p className="text-muted-foreground">Freelance projects, Consulting, Full-time roles</p>
-                  </div>
+                ))}
+              </div>
+              <div className="grid grid-cols-1 gap-6 mt-6">
+                <div className="flex flex-col">
+                  <span className="text-xs font-bold uppercase tracking-wider text-primary mb-1">Present Address</span>
+                  <span className="text-foreground font-medium">Shaheb bazar road, monichottor, Rajshahi, Boalia, Rajshahi</span>
                 </div>
-                
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary flex-shrink-0">
-                    <Layout className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold mb-1">Services</h4>
-                    <p className="text-muted-foreground">Web Design, Development, Branding, Motion</p>
-                  </div>
+                <div className="flex flex-col">
+                  <span className="text-xs font-bold uppercase tracking-wider text-primary mb-1">Permanent Address</span>
+                  <span className="text-foreground font-medium">Village: Sonapatil, Post Office: Naldanga Hat, Naldanga, Natore</span>
                 </div>
               </div>
             </div>

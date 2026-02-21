@@ -48,7 +48,7 @@ export function Navigation() {
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 group z-50 relative">
             <span className="text-2xl font-bold font-display tracking-tight group-hover:text-primary transition-colors">
-              Shopnil<span className="text-primary">.</span>
+              Md. Sadikul Islam (Shopnil)<span className="text-primary">.</span>
             </span>
           </Link>
 
