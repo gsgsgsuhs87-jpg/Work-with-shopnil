@@ -1,0 +1,56 @@
+import { Github, Twitter, Linkedin, Instagram, Mail } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-foreground text-background py-16">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+          <div className="col-span-1 md:col-span-2">
+            <h3 className="text-3xl font-bold font-display mb-4">Shopnil<span className="text-primary">.</span></h3>
+            <p className="text-gray-400 max-w-sm leading-relaxed">
+              Innovating through design, storytelling, and technology. 
+              Creating digital experiences that matter.
+            </p>
+          </div>
+          
+          <div>
+            <h4 className="text-lg font-bold mb-6 font-display">Navigation</h4>
+            <ul className="space-y-3">
+              {['About', 'Expertise', 'Projects', 'Contact'].map((item) => (
+                <li key={item}>
+                  <a href={`#${item.toLowerCase()}`} className="text-gray-400 hover:text-white transition-colors">
+                    {item}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="text-lg font-bold mb-6 font-display">Connect</h4>
+            <div className="flex gap-4">
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+                <Github className="w-5 h-5" />
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+                <Linkedin className="w-5 h-5" />
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+                <Instagram className="w-5 h-5" />
+              </a>
+            </div>
+            <a href="mailto:hello@shopnil.dev" className="inline-flex items-center gap-2 mt-6 text-gray-400 hover:text-white transition-colors">
+              <Mail className="w-4 h-4" />
+              hello@shopnil.dev
+            </a>
+          </div>
+        </div>
+        
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+          <p>&copy; {new Date().getFullYear()} Shopnil. All rights reserved.</p>
+          <p>Designed & Built with passion.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
