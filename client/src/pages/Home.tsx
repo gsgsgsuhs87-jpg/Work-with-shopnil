@@ -154,28 +154,41 @@ export default function Home() {
               <h2 className="text-4xl md:text-5xl font-bold font-display mb-6">A Journey of Creativity & Innovation</h2>
               <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
                 <p>
-                  My journey began with a curiosity for how things work and a passion for how things look. Today, I stand at the intersection of technology and art, crafting solutions that are both functional and beautiful.
+                  I am a motivated and disciplined individual, recently graduated with a strong desire to build a professional career. Skilled in MS Word, Excel, data entry, and communication, I also have growing expertise as a video editor using Adobe Premiere Pro and After Effects. 
                 </p>
                 <p>
-                  Fluent in bilingual communication, I bridge gaps between diverse audiences. My entrepreneurial spirit has led me to launch initiatives that solve real-world problems, always with a design-first approach.
+                  Eager to learn motion graphics, color grading, and sound design, I am adaptable, honest, and dedicated, seeking an entry-level role to grow and contribute to organizational success. My objective is to work in an institution where discipline & high tech environment will ensure development & will more skillful than other sector.
                 </p>
-                <div className="grid grid-cols-2 gap-4 mt-8">
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="text-primary w-5 h-5" />
-                    <span className="font-medium text-foreground">Strategic Branding</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="text-primary w-5 h-5" />
-                    <span className="font-medium text-foreground">Digital Product Design</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="text-primary w-5 h-5" />
-                    <span className="font-medium text-foreground">Motion Graphics</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="text-primary w-5 h-5" />
-                    <span className="font-medium text-foreground">Full Stack Dev</span>
-                  </div>
+                <div className="mt-8 space-y-4">
+                  <h4 className="text-foreground font-bold font-display uppercase tracking-wider text-sm">Special Qualifications</h4>
+                  <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <li className="flex items-center gap-2">
+                      <CheckCircle className="text-primary w-4 h-4 shrink-0" />
+                      <span className="text-sm">Ability to work independently</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle className="text-primary w-4 h-4 shrink-0" />
+                      <span className="text-sm">Work with people of all levels</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle className="text-primary w-4 h-4 shrink-0" />
+                      <span className="text-sm">Work under pressure</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle className="text-primary w-4 h-4 shrink-0" />
+                      <span className="text-sm">Report preparation & Communication</span>
+                    </li>
+                  </ul>
+                </div>
+                <div className="mt-8">
+                   <h4 className="text-foreground font-bold font-display uppercase tracking-wider text-sm mb-4">Core Strengths</h4>
+                   <div className="flex flex-wrap gap-2">
+                     {["Hardworking", "Honest", "Responsible", "Punctual", "Computer literate", "Teamwork", "Problem-solving", "Time management", "MS Office", "Data entry"].map((tag) => (
+                       <span key={tag} className="px-3 py-1 bg-primary/5 border border-primary/10 rounded-full text-xs font-medium text-primary">
+                         {tag}
+                       </span>
+                     ))}
+                   </div>
                 </div>
               </div>
             </motion.div>
