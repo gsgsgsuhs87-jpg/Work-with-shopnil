@@ -25,6 +25,10 @@ export interface IStorage {
 
   // Contact
   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
+  getContactMessages(): Promise<ContactMessage[]>;
+
+  // Auth
+  getUserByUsername(username: string): Promise<User | undefined>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -43,6 +47,15 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
+  async updateProject(id: number, updates: Partial<InsertProject>): Promise<Project> {
+    const [updated] = await db.update(projects).set(updates).where(eq(projects.id, id)).returning();
+    return updated;
+  }
+
+  async deleteProject(id: number): Promise<void> {
+    await db.delete(projects).where(eq(projects.id, id));
+  }
+
   // Testimonials
   async getTestimonials(): Promise<Testimonial[]> {
     return await db.select().from(testimonials).orderBy(desc(testimonials.id));
@@ -58,9 +71,28 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
+  async deleteTestimonial(id: number): Promise<void> {
+    await db.delete(testimonials).where(eq(testimonials.id, id));
+  }
+
   // Contact
   async createContactMessage(message: InsertContactMessage): Promise<ContactMessage> {
     const [created] = await db.insert(contactMessages).values(message).returning();
+    return created;
+  }
+
+  async getContactMessages(): Promise<ContactMessage[]> {
+    return await db.select().from(contactMessages).orderBy(desc(contactMessages.createdAt));
+  }
+
+  // Auth
+  async getUserByUsername(username: string): Promise<User | undefined> {
+    const [user] = await db.select().from(users).where(eq(users.username, username));
+    return user;
+  }
+
+  async createUser(user: InsertUser): Promise<User> {
+    const [created] = await db.insert(users).values(user).returning();
     return created;
   }
 }

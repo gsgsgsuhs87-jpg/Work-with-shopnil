@@ -44,6 +44,17 @@ export function useTestimonials() {
 // ============================================
 // CONTACT
 // ============================================
+export function useContactMessages() {
+  return useQuery<ContactMessageResponse[]>({
+    queryKey: [api.contact.list.path],
+    queryFn: async () => {
+      const res = await fetch(api.contact.list.path);
+      if (!res.ok) throw new Error("Failed to fetch messages");
+      return await res.json();
+    },
+  });
+}
+
 export function useContactMutation() {
   return useMutation({
     mutationFn: async (data: ContactInput) => {

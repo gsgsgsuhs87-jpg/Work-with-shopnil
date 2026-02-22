@@ -1,6 +1,8 @@
-import { pgTable, text, serial, timestamp } from "drizzle-orm/pg-core";
+import { pgTable, text, serial, timestamp, varchar } from "drizzle-orm/pg-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
+
+export * from "./models/auth";
 
 // Projects & Ventures, Video Editing, App Design, etc.
 export const projects = pgTable("projects", {

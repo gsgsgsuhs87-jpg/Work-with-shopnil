@@ -3,11 +3,16 @@ import { type Server } from "http";
 import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
+import { setupAuth, registerAuthRoutes, isAuthenticated } from "./replit_integrations/auth";
 
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
+  // Setup Auth first
+  await setupAuth(app);
+  registerAuthRoutes(app);
+
   // Projects
   app.get(api.projects.list.path, async (req, res) => {
     try {
@@ -30,6 +35,35 @@ export async function registerRoutes(
     }
   });
 
+  app.post(api.projects.create.path, isAuthenticated, async (req, res) => {
+    try {
+      const input = api.projects.create.input.parse(req.body);
+      const project = await storage.createProject(input);
+      res.status(201).json(project);
+    } catch (err) {
+      res.status(400).json({ message: "Invalid project data" });
+    }
+  });
+
+  app.patch(api.projects.update.path, isAuthenticated, async (req, res) => {
+    try {
+      const input = api.projects.update.input.parse(req.body);
+      const project = await storage.updateProject(Number(req.params.id), input);
+      res.json(project);
+    } catch (err) {
+      res.status(400).json({ message: "Invalid update data" });
+    }
+  });
+
+  app.delete(api.projects.delete.path, isAuthenticated, async (req, res) => {
+    try {
+      await storage.deleteProject(Number(req.params.id));
+      res.status(204).send();
+    } catch (err) {
+      res.status(500).json({ message: "Failed to delete project" });
+    }
+  });
+
   // Testimonials
   app.get(api.testimonials.list.path, async (req, res) => {
     try {
@@ -40,7 +74,35 @@ export async function registerRoutes(
     }
   });
 
+  app.post(api.testimonials.create.path, isAuthenticated, async (req, res) => {
+    try {
+      const input = api.testimonials.create.input.parse(req.body);
+      const testimonial = await storage.createTestimonial(input);
+      res.status(201).json(testimonial);
+    } catch (err) {
+      res.status(400).json({ message: "Invalid testimonial data" });
+    }
+  });
+
+  app.delete(api.testimonials.delete.path, isAuthenticated, async (req, res) => {
+    try {
+      await storage.deleteTestimonial(Number(req.params.id));
+      res.status(204).send();
+    } catch (err) {
+      res.status(500).json({ message: "Failed to delete testimonial" });
+    }
+  });
+
   // Contact
+  app.get(api.contact.list.path, isAuthenticated, async (req, res) => {
+    try {
+      const messages = await storage.getContactMessages();
+      res.json(messages);
+    } catch (err) {
+      res.status(500).json({ message: "Failed to fetch messages" });
+    }
+  });
+
   app.post(api.contact.create.path, async (req, res) => {
     try {
       const input = api.contact.create.input.parse(req.body);
