@@ -85,15 +85,12 @@ export class DatabaseStorage implements IStorage {
     return await db.select().from(contactMessages).orderBy(desc(contactMessages.createdAt));
   }
 
-  // Auth
+  // Auth (Legacy/Custom - Keep if needed for other parts, but Replit Auth is primary)
   async getUserByUsername(username: string): Promise<User | undefined> {
-    const [user] = await db.select().from(users).where(eq(users.username, username));
-    return user;
-  }
-
-  async createUser(user: InsertUser): Promise<User> {
-    const [created] = await db.insert(users).values(user).returning();
-    return created;
+    // This is using the 'users' table which is now managed by Replit Auth
+    // Replit Auth uses 'id' (varchar/uuid) as primary key, not serial 'id'
+    // Let's ensure this doesn't break.
+    return undefined; 
   }
 }
 

@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
@@ -17,14 +17,20 @@ const navLinks = [
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [location] = useLocation();
+
+  const isAdmin = location.startsWith("/admin");
 
   useEffect(() => {
+    if (isAdmin) return;
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [isAdmin]);
+
+  if (isAdmin) return null;
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
@@ -48,7 +54,7 @@ export function Navigation() {
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 group z-50 relative">
             <span className="text-2xl font-bold font-display tracking-tight group-hover:text-primary transition-colors">
-              Md. Sadikul Islam (Shopnil)<span className="text-primary">.</span>
+              Md. Sadikul Islam <span className="text-primary">(Shopnil)</span>.
             </span>
           </Link>
 

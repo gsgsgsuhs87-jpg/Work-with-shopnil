@@ -85,7 +85,7 @@ export default function Admin() {
                         <TableRow key={p.id}>
                           <TableCell className="font-medium">{p.title}</TableCell>
                           <TableCell className="capitalize">{p.category}</TableCell>
-                          <TableCell>{p.link ? <a href={p.link} target="_blank" rel="noreferrer" className="text-primary hover:underline flex items-center gap-1"><ExternalLink className="w-3 h-3" /> Visit</a> : '-'}</TableCell>
+                          <TableCell>{p.link ? <a href={p.link.startsWith('http') ? p.link : `https://${p.link}`} target="_blank" rel="noreferrer" className="text-primary hover:underline flex items-center gap-1"><ExternalLink className="w-3 h-3" /> Visit</a> : '-'}</TableCell>
                           <TableCell className="text-right">
                             <Button variant="ghost" size="icon" className="text-destructive"><Trash2 className="w-4 h-4" /></Button>
                           </TableCell>

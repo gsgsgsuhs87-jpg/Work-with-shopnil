@@ -6,10 +6,9 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-3xl font-bold font-display mb-4">Md. Sadikul Islam (Shopnil)<span className="text-primary">.</span></h3>
+            <h3 className="text-3xl font-bold font-display mb-4">Md. Sadikul Islam <span className="text-primary">(Shopnil)</span>.</h3>
             <p className="text-gray-400 max-w-sm leading-relaxed">
-              Innovating through design, storytelling, and technology. 
-              Creating digital experiences that matter.
+              Professional Video Editor & Creative Designer specializing in high-impact visual storytelling and AI-powered content creation.
             </p>
           </div>
           
@@ -48,7 +47,11 @@ export function Footer() {
         
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
           <p>&copy; {new Date().getFullYear()} Md. Sadikul Islam (Shopnil). All rights reserved.</p>
-          <p>Designed & Built with passion.</p>
+          <div className="flex gap-4">
+            <a href="/admin" className="hover:text-primary transition-colors">Admin</a>
+            <span>|</span>
+            <p>Designed & Built with passion.</p>
+          </div>
         </div>
       </div>
     </footer>
