@@ -47,11 +47,7 @@ export function Footer() {
         
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
           <p>&copy; {new Date().getFullYear()} Md. Sadikul Islam (Shopnil). All rights reserved.</p>
-          <div className="flex gap-4">
-            <a href="/admin" className="hover:text-primary transition-colors">Admin</a>
-            <span>|</span>
-            <p>Designed & Built with passion.</p>
-          </div>
+          <p>Designed & Built with passion.</p>
         </div>
       </div>
     </footer>

@@ -1,16 +1,7 @@
+import { users, projects, testimonials, contactMessages, type Project, type InsertProject, type Testimonial, type InsertTestimonial, type ContactMessage, type InsertContactMessage } from "@shared/schema";
+import { type User } from "@shared/models/auth";
 import { db } from "./db";
-import {
-  projects,
-  testimonials,
-  contactMessages,
-  type InsertProject,
-  type InsertTestimonial,
-  type InsertContactMessage,
-  type Project,
-  type Testimonial,
-  type ContactMessage,
-} from "@shared/schema";
-import { eq, desc, asc } from "drizzle-orm";
+import { eq, asc, desc } from "drizzle-orm";
 
 export interface IStorage {
   // Projects

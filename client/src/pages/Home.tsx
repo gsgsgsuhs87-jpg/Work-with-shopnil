@@ -103,9 +103,6 @@ export default function Home() {
               <Button variant="outline" size="lg" className="rounded-full px-8 text-base h-12 border-primary/20 hover:bg-primary/5" onClick={() => document.getElementById('contact')?.scrollIntoView({behavior: 'smooth'})}>
                 Start a Project
               </Button>
-              <Button variant="ghost" size="lg" className="rounded-full px-8 text-base h-12 text-muted-foreground hover:text-primary" onClick={() => window.location.href = "/admin"}>
-                Admin Login
-              </Button>
             </div>
           </motion.div>
         </motion.div>
