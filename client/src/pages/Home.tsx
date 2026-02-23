@@ -17,6 +17,8 @@ import { useToast } from "@/hooks/use-toast";
 import { Skeleton } from "@/components/ui/skeleton";
 import portraitImg from "@assets/A_digital_photograph_features_a_young_South_Asian_-1_1771772380780.png";
 import heroImg from "@assets/thearkow-man-5638146_1920_1771773374731.jpg";
+import masterpieceImg from "@assets/Lets-Create-Your-Next-Video-Masterpiece_(1)_1771887990741.png";
+import specializationsImg from "@assets/Specializations_1771887990742.png";
 
 export default function Home() {
   const { data: projects, isLoading: projectsLoading } = useProjects();
@@ -233,6 +235,10 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <SectionHeading title="What I Specialize In" subtitle="My Expertise" />
           
+          <div className="mb-16 rounded-3xl overflow-hidden shadow-2xl border border-border">
+            <img src={specializationsImg} alt="Specializations" className="w-full h-auto" />
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { icon: Play, title: "Smooth Transitions", desc: "Crafting seamless storytelling cuts that keep viewers engaged." },
@@ -268,6 +274,10 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <SectionHeading title="Latest Masterpieces" subtitle="Video Portfolio" />
           
+          <div className="mb-16 rounded-3xl overflow-hidden shadow-2xl border border-border">
+            <img src={masterpieceImg} alt="Let's Create Your Next Video Masterpiece" className="w-full h-auto" />
+          </div>
+
           {projectsLoading ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[1, 2, 3].map(i => <Skeleton key={i} className="h-64 w-full rounded-3xl" />)}

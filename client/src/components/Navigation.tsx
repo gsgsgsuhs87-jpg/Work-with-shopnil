@@ -10,7 +10,6 @@ const navLinks = [
   { name: "Expertise", href: "#expertise" },
   { name: "Video", href: "#video" },
   { name: "Apps", href: "#apps" },
-  { name: "Ventures", href: "#ventures" },
   { name: "Music", href: "#music" },
 ];
 
