@@ -83,30 +83,45 @@ export default function Home() {
           style={{ y: heroY, opacity: heroOpacity }}
           className="container max-w-5xl mx-auto text-center z-10 relative px-4"
         >
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-          >
-            <span className="inline-block py-1 px-4 rounded-full bg-primary/10 text-primary text-sm font-bold tracking-widest uppercase mb-6 border border-primary/20 backdrop-blur-sm">
-              Professional Video Editor & Designer
-            </span>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold font-display tracking-tight leading-[1.1] mb-8 text-balance">
-              Your Story, My Design — From <span className="text-gradient">Motion</span> to Mobile
-            </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
-              I am Md. Sadikul Islam (Shopnil) — I don’t just edit videos — I create visual symphonies using Adobe Premiere Pro, After Effects, and AI.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button size="lg" className="rounded-full px-8 text-base h-12 shadow-lg shadow-primary/20 bg-primary hover:bg-primary/90" onClick={() => document.getElementById('video')?.scrollIntoView({behavior: 'smooth'})}>
-                View My Masterpieces
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
-              <Button variant="outline" size="lg" className="rounded-full px-8 text-base h-12 border-primary/20 hover:bg-primary/5" onClick={() => document.getElementById('contact')?.scrollIntoView({behavior: 'smooth'})}>
-                Start a Project
-              </Button>
-            </div>
-          </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+            >
+              <motion.span 
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.8, delay: 0.5 }}
+                className="inline-block py-2 px-6 rounded-full bg-primary/20 text-primary text-sm font-bold tracking-widest uppercase mb-8 border border-primary/30 backdrop-blur-md vip-glow"
+              >
+                Professional Video Editor & Designer
+              </motion.span>
+              <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold font-display tracking-tighter leading-[0.85] mb-10 text-balance">
+                Your Story, My <span className="text-gradient">Design</span>
+              </h1>
+              <motion.p 
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 1, delay: 0.8 }}
+                className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed font-light"
+              >
+                I am <span className="text-primary font-medium">Md. Sadikul Islam (Shopnil)</span> — crafting visual masterpieces using Adobe Premiere Pro, After Effects, and AI.
+              </motion.p>
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 1 }}
+                className="flex flex-col sm:flex-row items-center justify-center gap-6"
+              >
+                <Button size="lg" className="rounded-full px-10 text-lg h-14 shadow-2xl shadow-primary/40 bg-primary hover:bg-primary/80 transition-all hover:scale-105 active:scale-95 font-bold" onClick={() => document.getElementById('video')?.scrollIntoView({behavior: 'smooth'})}>
+                  View Masterpieces
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+                <Button variant="outline" size="lg" className="rounded-full px-10 text-lg h-14 border-primary/30 hover:bg-primary/10 transition-all hover:scale-105 active:scale-95 font-bold" onClick={() => document.getElementById('contact')?.scrollIntoView({behavior: 'smooth'})}>
+                  Start a Project
+                </Button>
+              </motion.div>
+            </motion.div>
         </motion.div>
         
         <motion.div 
