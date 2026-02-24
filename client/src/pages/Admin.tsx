@@ -25,8 +25,9 @@ export default function Admin() {
 
   if (authLoading || !isAuthenticated) {
     return (
-      <div className="h-screen w-full flex items-center justify-center">
-        <Loader2 className="w-8 h-8 animate-spin text-primary" />
+      <div className="h-screen w-full flex flex-col items-center justify-center gap-4 bg-background">
+        <Loader2 className="w-12 h-12 animate-spin text-primary" />
+        <p className="text-muted-foreground animate-pulse font-medium">Authenticating VIP Access...</p>
       </div>
     );
   }
